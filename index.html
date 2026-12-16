@@ -51,5 +51,8 @@
   </main>
 
   <footer id="contact" class="site-footer"><p class="brand">Larry Productions</p><p>Founded by Nicolás Cañete · Jonel Smis</p><div><a href="mailto:larryproductionsncwl@gmail.com">larryproductionsncwl@gmail.com</a><a href="https://nicolascanete.github.io/Jonel_Smis_Portfolio/index.html">Portfolio</a><a href="https://larry-productions.itch.io/">itch.io</a></div></footer>
+  <script>
+    (()=>{const videos=[...document.querySelectorAll('.hero-art video')];const sync=()=>videos.forEach(video=>{const active=getComputedStyle(video).opacity!=='0';if(active)video.play().catch(()=>{});else video.pause()});sync();setInterval(sync,250)})();
+  </script>
 </body>
 </html>
