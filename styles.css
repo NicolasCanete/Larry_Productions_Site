@@ -17,3 +17,12 @@ body:before{background:linear-gradient(#07111dcc,#10172eaa),#0b1020}
 .hero-art .reel-1{animation-delay:0s}.hero-art .reel-2{animation-delay:8s}.hero-art .reel-3{animation-delay:16s}.hero-art .reel-4{animation-delay:24s}
 @keyframes heroReel{0%,22%{opacity:1}25%,100%{opacity:0}}
 @media (prefers-reduced-motion:reduce){.hero-art .reel-item{display:none;animation:none}.hero-art .reel-1{display:block;opacity:1}}
+
+/* Larry green palette. */
+:root{--ink:#f2f7ed;--muted:#bfd0bd;--night:#07130d;--panel:#102319ed;--line:#4b7656;--lavender:#bce99f}
+body:before{background:linear-gradient(#07180dcc,#0d2a18aa),#07130d}
+body:after{background:#06130b66}
+.site-header{background:#07150ed9;border-bottom-color:#78a86b45}
+.hero:after{background:linear-gradient(90deg,#06170dd9 0%,#0a24149c 38%,#0a24141a 78%),linear-gradient(0deg,#06170ddb 0%,transparent 54%)}
+.hero-art{border-color:#77a96f;background:#12291a}
+.button-primary{color:#07130d}
