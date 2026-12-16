@@ -9,3 +9,11 @@
 .hero-copy{position:absolute;z-index:2;left:max(24px,calc((100vw - var(--max))/2 + 24px));bottom:clamp(34px,8vw,92px);max-width:620px;order:initial;text-shadow:0 3px 18px #050914cc}
 .hero-lede{color:#f1efff;max-width:38rem}
 @media (max-width:800px){.hero{min-height:700px}.hero-copy{left:24px;right:24px;bottom:38px}.hero-art img{object-position:center}.hero h1{font-size:clamp(3.5rem,15vw,6rem)}}
+
+/* Game reel and studio mark. */
+body:before{background:linear-gradient(#07111dcc,#10172eaa),#0b1020}
+.brand{display:inline-flex;align-items:center;gap:10px}.brand-mark{display:block;width:32px;height:32px;object-fit:contain}
+.hero-art .reel-item{z-index:0;opacity:0;animation:heroReel 32s linear infinite}
+.hero-art .reel-1{animation-delay:0s}.hero-art .reel-2{animation-delay:8s}.hero-art .reel-3{animation-delay:16s}.hero-art .reel-4{animation-delay:24s}
+@keyframes heroReel{0%,22%{opacity:1}25%,100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.hero-art .reel-item{display:none;animation:none}.hero-art .reel-1{display:block;opacity:1}}
