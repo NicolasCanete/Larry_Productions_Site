@@ -27,3 +27,4 @@ body:after{background:#06130b66}
 .hero:after{background:linear-gradient(90deg,#06170dd9 0%,#0a24149c 38%,#0a24141a 78%),linear-gradient(0deg,#06170ddb 0%,transparent 54%)}
 .hero-art{border-color:#77a96f;background:#12291a}
 .button-primary{color:#07130d}
+.feature + .feature{margin-top:18px}
